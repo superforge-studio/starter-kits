@@ -3,6 +3,16 @@
 The HighLevel kit's versions, newest first. `kit.json` has the current one,
 and the Foundation release it was last checked on.
 
+## 1.0.2 (Nov 30, 2026)
+
+Checked on Foundation 1.1.1, whose `pnpm check` passes in a copy that
+isn't on GitHub yet: `KIT.md`'s step 3 no longer has Claude run
+`UPGRADE_FROM=main pnpm check` there, and a copy on 1.1.0 is asked to
+update first (step 1). Checked by adding the kit to a fresh 1.1.1 copy
+with no `origin`, where `pnpm check` passed with the upgrade test over
+the copy's `main`. 1.1.1 changes nothing else the kit touches, so the
+import against a real sub-account is as 1.0.1 checked it.
+
 ## 1.0.1 (Nov 30, 2026)
 
 From adding the kit to a fresh copy against a real sub-account: `KIT.md`'s
