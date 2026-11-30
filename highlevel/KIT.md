@@ -38,9 +38,11 @@ ignores, and into Railway's dashboard for production.
   tell the owner the copy needs an update first (`workbench/updating.md`),
   and stop.
 - The copy runs on this computer: `pnpm install` has been run, and
-  `pnpm dev` starts. If `START-HERE.md` is still there and
-  `workbench/setup/1-see-it.md` hasn't been done, do that step first: the
-  kit can go in before the rest of the setup.
+  `pnpm dev` starts. The kit can go in at any point of the copy's own
+  setup: if `START-HERE.md` is still there, the owner asked for this kit,
+  so add it now, say the setup carries on after, and start the setup only
+  if they want to. Until the setup's third step puts the app online, the
+  import runs into this computer's database.
 - None of the tables the kit adds is there already
   (`source/database/schema/`): `contacts`, `email_addresses`,
   `phone_numbers`, `social_profiles`, `email_messages`,
