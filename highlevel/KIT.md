@@ -233,7 +233,7 @@ to them. The snippets are in the copy's style: four spaces, no semicolons.
   template ships" if it's still there, with `kit.json`'s version:
 
     ```markdown
-    - **`source/backend/highlevel/`** — the business's HighLevel sub-account, brought in and kept current, read-only, from Superforge's HighLevel kit 1.0.1 (github.com/superforge-studio/starter-kits): `app.ts`, which sub-account by its location ID, when keeping it current began (`KEEP_CURRENT_SINCE`) and the phone country, `index.ts`'s `appHighLevel()`, with its token from `HIGHLEVEL_PIT`, `client.ts`, its calls, paced (`pacing.ts`), tried again and checked with zod (`records.ts`), `jobs.ts`, the job `import-highlevel`, listed in `jobs/app.ts`, a dry run, then each contact with their whole history a step each (`import/`), never writing over a change made here, and `sync/`, the scheduled read every five minutes of what changed since the last, on a runner listed in `workflows/app.ts`; its README has what comes in where.
+    - **`source/backend/highlevel/`** — the business's HighLevel sub-account, brought in and kept current, read-only, from Superforge's HighLevel kit 1.0.2 (github.com/superforge-studio/starter-kits): `app.ts`, which sub-account by its location ID, when keeping it current began (`KEEP_CURRENT_SINCE`) and the phone country, `index.ts`'s `appHighLevel()`, with its token from `HIGHLEVEL_PIT`, `client.ts`, its calls, paced (`pacing.ts`), tried again and checked with zod (`records.ts`), `jobs.ts`, the job `import-highlevel`, listed in `jobs/app.ts`, a dry run, then each contact with their whole history a step each (`import/`), never writing over a change made here, and `sync/`, the scheduled read every five minutes of what changed since the last, on a runner listed in `workflows/app.ts`; its README has what comes in where.
     - **`source/database/schema/contacts.ts`** — the HighLevel kit's tables, which `schema/app.ts` exports: `contacts`, their `email_addresses`, `phone_numbers` and `social_profiles`, every message through them (`email_messages` with `email_participants`, `phone_messages`, `phone_calls`, `social_messages`), `calendars`, `appointments`, `tasks`, `notes`, `external_ids`, what a row is called in HighLevel with the record as it last sent it, and `fields` with `record_fields`, a contact's fields; their fixed lists in `utilities/contacts.ts`, and where the scheduled read got to in the bucket (`storage/highlevel.ts`).
     ```
 
@@ -249,10 +249,7 @@ pnpm database:generate --name=highlevel
 
 **Check**: `pnpm format && pnpm check` passes. The kit brings its own
 tests (`source/backend/highlevel/**/tests/`), against a sub-account made
-up in memory. A copy that isn't on GitHub yet has no `origin/main` for
-the upgrade test to start from, which fails it with "Not a valid object
-name origin/main": run `pnpm format && UPGRADE_FROM=main pnpm check`
-there, which upgrades from the copy's own `main`, before the kit.
+up in memory.
 
 ## 4. Point it at the sub-account
 
