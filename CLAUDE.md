@@ -50,6 +50,10 @@ Every kit's folder has the same files:
 - **Written as Foundation is**: American English, whole words for names,
   "log in", and Foundation's code conventions (`workbench/writing-code.md`
   in Foundation), since the code lands in a copy of it.
+- **A snippet in `KIT.md` is in the copy's style**, four spaces and no
+  semicolons, as biome formats it there. A Markdown formatter that rewrites
+  code blocks (Prettier, by default) breaks them: run one with
+  `--embedded-language-formatting=off`, or not at all.
 
 ## Checking a kit
 

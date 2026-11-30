@@ -111,7 +111,7 @@ export async function planImport(
               })
             : []
         lines.push(
-            `Would bring in all ${changes} contacts from HighLevel's ${account} (${highlevel.location_id}), each with their texts, calls, emails, direct messages, notes, tasks and appointments, at about five calls a contact.${latest.length === 0 ? "" : ` The latest added, to try it on first with { contacts: [...] }: ${latest.join(", ")}.`}`
+            `Would bring in all ${changes} contacts from HighLevel's ${account} (${highlevel.location_id}), each with their texts, calls, emails, direct messages, notes, tasks and appointments, at six calls a contact and one more for each email.${latest.length === 0 ? "" : ` The latest added, to try it on first with { contacts: [...] }: ${latest.join(", ")}.`}`
         )
     } else {
         let before = 0

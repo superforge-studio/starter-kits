@@ -69,14 +69,15 @@ takes `{ contacts: [<HighLevel contact IDs>] }`, up to 100, to try it on a
 few, or `{}` for every contact the sub-account has.
 
 - **The dry run** reads, never writes: which sub-account, the scopes the
-  token is missing, how many contacts it would bring and how many are
-  here already by an email address or a phone number, who on HighLevel's
-  team isn't on the team here (`backend/auth/app.ts`), whose messages would
+  token is missing, how many contacts it would bring (and, for the
+  contacts it's given, how many are here already by an email address or
+  a phone number), the latest few to try it on, who on HighLevel's team
+  isn't on the team here (`backend/auth/app.ts`), whose messages would
   come in without a sender, and how the custom fields come in.
 - **The run** reads the team, the calendars and the custom fields once
   (`import/setup.ts`), then each contact with their fields and their whole
   history, a step each (`import/contact.ts`). DBOS picks it up where it
-  stopped. It's about five calls a contact.
+  stopped. It's six calls a contact, and one more for each email.
 - **It's safe to run again**, a step or the whole job: every row it makes
   keeps HighLevel's ID beside it (`external_ids`), and is found by it the
   next time rather than made twice.
@@ -170,8 +171,9 @@ burst, and keeps a reserve of the day:
 
 The import waits rather than fails: a contact's step that finds the day
 held makes no call, and the run waits for the day to start again, in
-steps of at most nine minutes (`import/held.ts`). At about five calls a
-contact, about 35,000 contacts fit in a day.
+steps of at most nine minutes (`import/held.ts`). At six calls a contact
+and one more for each email, about 20,000 contacts fit in a day: 22,500
+took about seven hours on superforge.studio's own sub-account.
 
 ## Keeping it current
 
