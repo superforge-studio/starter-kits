@@ -41,14 +41,16 @@ Claude reads the kit, adds it on a branch, and asks you for two things:
 
 Then it runs a dry run that changes nothing, tries a few of your contacts
 so you can check them, brings in the rest, and switches on the
-five-minute sync.
+five-minute sync. It works on your computer first, so your copy doesn't
+need to be online yet.
 
 ## How long it takes
 
-About five HighLevel API calls a contact, which comes to roughly 1,000
-contacts every 15 minutes. HighLevel allows a token 200,000 calls a day,
-so above about 35,000 contacts the import pauses until the next day and
-then carries on by itself.
+Six HighLevel API calls a contact, and one more for each email, which
+comes to roughly 1,000 contacts every 20 to 30 minutes: 22,500 contacts
+took about seven hours. HighLevel allows a token 200,000 calls a day, so
+above about 20,000 contacts the import may pause until the next day, then
+carries on by itself.
 
 ## What it leaves out, for now
 
