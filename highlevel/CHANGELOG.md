@@ -3,6 +3,15 @@
 The HighLevel kit's versions, newest first. `kit.json` has the current one,
 and the Foundation release it was last checked on.
 
+## 1.0.3 (Dec 17, 2026)
+
+The copy's guide is its `AGENTS.md`, as Foundation is moving it there:
+`KIT.md` has Claude add the kit's lines under `AGENTS.md`'s "This app's
+own" and read the copy's `AGENTS.md`, and the reference README says the
+kit's version is there. A copy whose `AGENTS.md` only points to
+`CLAUDE.md` reads `CLAUDE.md` instead, so the kit still goes into one on
+Foundation 1.1.1 as before. Nothing else changes.
+
 ## 1.0.2 (Nov 30, 2026)
 
 Checked on Foundation 1.1.1, whose `pnpm check` passes in a copy that
