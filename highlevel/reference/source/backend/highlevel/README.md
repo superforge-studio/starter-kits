@@ -10,7 +10,7 @@ From Superforge's HighLevel kit
 ([superforge-studio/starter-kits](https://github.com/superforge-studio/starter-kits),
 `highlevel/`), which distills superforge.studio's own sync. The kit's
 version this came from is in the line under "This app's own" in
-`CLAUDE.md`.
+`AGENTS.md`.
 
 | File               | What it is                                                                                    |
 | ------------------ | --------------------------------------------------------------------------------------------- |

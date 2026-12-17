@@ -20,9 +20,12 @@ the change lists) is what was learned from reading real sub-accounts, and
 is best kept as it is. `reference/source/backend/highlevel/README.md`,
 which you copy in, says what comes in where; read it before step 1.
 
+The copy's guide is its `AGENTS.md` (in a copy of a Foundation from
+before the guide moved there, `AGENTS.md` only points to `CLAUDE.md`,
+which holds it: there, read `CLAUDE.md` wherever this says `AGENTS.md`).
 Everything below runs in the copy's own folder, on a branch, as its
-`CLAUDE.md` says to work there. Where a step talks to the owner, talk to
-them as `CLAUDE.md`'s "Who you're working with" says, or, while it still
+`AGENTS.md` says to work there. Where a step talks to the owner, talk to
+them as `AGENTS.md`'s "Who you're working with" says, or, while it still
 says "Not said yet", in plain words, and ask whether they've worked with
 code before.
 
@@ -229,11 +232,11 @@ to them. The snippets are in the copy's style: four spaces, no semicolons.
     HIGHLEVEL_PIT=
     ```
 
-- **`CLAUDE.md`**, under "This app's own", in place of "None, as the
+- **`AGENTS.md`**, under "This app's own", in place of "None, as the
   template ships" if it's still there, with `kit.json`'s version:
 
     ```markdown
-    - **`source/backend/highlevel/`** — the business's HighLevel sub-account, brought in and kept current, read-only, from Superforge's HighLevel kit 1.0.2 (github.com/superforge-studio/starter-kits): `app.ts`, which sub-account by its location ID, when keeping it current began (`KEEP_CURRENT_SINCE`) and the phone country, `index.ts`'s `appHighLevel()`, with its token from `HIGHLEVEL_PIT`, `client.ts`, its calls, paced (`pacing.ts`), tried again and checked with zod (`records.ts`), `jobs.ts`, the job `import-highlevel`, listed in `jobs/app.ts`, a dry run, then each contact with their whole history a step each (`import/`), never writing over a change made here, and `sync/`, the scheduled read every five minutes of what changed since the last, on a runner listed in `workflows/app.ts`; its README has what comes in where.
+    - **`source/backend/highlevel/`** — the business's HighLevel sub-account, brought in and kept current, read-only, from Superforge's HighLevel kit 1.0.3 (github.com/superforge-studio/starter-kits): `app.ts`, which sub-account by its location ID, when keeping it current began (`KEEP_CURRENT_SINCE`) and the phone country, `index.ts`'s `appHighLevel()`, with its token from `HIGHLEVEL_PIT`, `client.ts`, its calls, paced (`pacing.ts`), tried again and checked with zod (`records.ts`), `jobs.ts`, the job `import-highlevel`, listed in `jobs/app.ts`, a dry run, then each contact with their whole history a step each (`import/`), never writing over a change made here, and `sync/`, the scheduled read every five minutes of what changed since the last, on a runner listed in `workflows/app.ts`; its README has what comes in where.
     - **`source/database/schema/contacts.ts`** — the HighLevel kit's tables, which `schema/app.ts` exports: `contacts`, their `email_addresses`, `phone_numbers` and `social_profiles`, every message through them (`email_messages` with `email_participants`, `phone_messages`, `phone_calls`, `social_messages`), `calendars`, `appointments`, `tasks`, `notes`, `external_ids`, what a row is called in HighLevel with the record as it last sent it, and `fields` with `record_fields`, a contact's fields; their fixed lists in `utilities/contacts.ts`, and where the scheduled read got to in the bucket (`storage/highlevel.ts`).
     ```
 
@@ -296,7 +299,7 @@ The dry run reads HighLevel and changes nothing. Its `plan.summary` says:
 - **Whether `PHONE_COUNTRY`** needs to change.
 - **Who on HighLevel's team isn't on the team here.** Tell the owner who;
   adding them is a change to `source/backend/auth/app.ts` (the copy's
-  `CLAUDE.md` and `source/backend/auth/README.md` have how).
+  `AGENTS.md` and `source/backend/auth/README.md` have how).
 - **How the custom fields come in**, and which hold files, which stay in
   the kept record.
 

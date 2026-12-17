@@ -7,7 +7,7 @@ each.
 
 | Kit                     | What it does                                                               | Version | Checked on       |
 | ----------------------- | -------------------------------------------------------------------------- | ------- | ---------------- |
-| [HighLevel](highlevel/) | Pulls a HighLevel sub-account into your own database, and keeps it current | 1.0.2   | Foundation 1.1.1 |
+| [HighLevel](highlevel/) | Pulls a HighLevel sub-account into your own database, and keeps it current | 1.0.3   | Foundation 1.1.1 |
 
 ## Adding a kit
 
